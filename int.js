@@ -52,7 +52,7 @@ campaignTrail_temp.temp_election_list = [
     }
 ]
 
-campaignTrail_temp.credits = "Clint Beastwood"
+campaignTrail_temp.credits = "Ohas. Full Credits in furthur reading"
 
 campaignTrail_temp.candidate_json = [
     {
@@ -404,7 +404,9 @@ document.getElementById("header").src = "https://i.imgur.com/PWkQzXU.gif";
     const banners = [
         "https://i.imgur.com/PWkQzXU.gif",
         "https://file.garden/aUjAupxGEFbQH4RI/Untitled1424_20261226233402.webp",
-        "https://file.garden/aUjAupxGEFbQH4RI/Untitled1424_20261226231956.webp"
+        "https://file.garden/aUjAupxGEFbQH4RI/Untitled1424_20261226231956.webp",
+        "https://file.garden/aUjAupxGEFbQH4RI/Untitled1424_20261227000143.webp"
+
     ];
     let currentBanner = 0;
     const header = document.getElementById("header");
