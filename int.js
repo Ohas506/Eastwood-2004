@@ -405,7 +405,8 @@ document.getElementById("header").src = "https://i.imgur.com/PWkQzXU.gif";
         "https://i.imgur.com/PWkQzXU.gif",
         "https://file.garden/aUjAupxGEFbQH4RI/Untitled1424_20261226233402.webp",
         "https://file.garden/aUjAupxGEFbQH4RI/Untitled1424_20261226231956.webp",
-        "https://file.garden/aUjAupxGEFbQH4RI/Untitled1424_20261227000143.webp"
+        "https://file.garden/aUjAupxGEFbQH4RI/Untitled1424_20261227000143.webp",
+        "https://file.garden/aUjAupxGEFbQH4RI/Untitled1424_20261231185641.webp"
 
     ];
     let currentBanner = 0;
